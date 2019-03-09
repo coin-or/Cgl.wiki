@@ -30,6 +30,7 @@ Cover-lifting methods:
      In the 5th occurence of &rho;, the subscript should be `h+1` (not `h`).
      The function `g` is implemented as a "while" loop, dividing the domain of the lifting function into segments.
      For the example given in the reference, here are the segments used in the code:
+
      | endpoint                   | endpoint                   | function value |
      |----------------------------|----------------------------|----------------|
      | zero                       | `muMinusLamba[1]`          | zero |
